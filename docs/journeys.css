@@ -1,0 +1,203 @@
+.travel-window{width:min(1080px,95vw);max-width:1080px}.travel-window .window-content{padding:0;background:#f8f5eb}.lj{color:#43584e;font-family:Georgia,'Times New Roman',serif;position:relative;isolation:isolate}.lj button{font:inherit;cursor:pointer}.lj button:focus-visible{outline:3px solid #897b9c;outline-offset:4px}.lj-top,.lj-footer{display:flex;justify-content:space-between;gap:12px;padding:18px 30px;font:10px/1.5 system-ui;letter-spacing:1.5px}.lj-top{border-bottom:1px solid #dfe2d5}.lj-top>span:last-child,.lj-footer{letter-spacing:.5px;color:#788174}.lj-heading{text-align:center;padding:30px 20px 22px}.lj-kicker{font:9px/1.6 system-ui;letter-spacing:2.5px;color:#7d8a76}.lj .lj-heading h1{font:normal clamp(30px,4vw,48px)/1.15 Georgia;margin:10px 0;color:#43584e}.lj-heading h1>span{font-size:24px;display:inline-block;vertical-align:top;color:#a8aa7d;margin-left:9px}.lj .lj-heading p{font-size:15px;margin:12px 0 0;color:#7a8172}.lj-landscape{height:290px;position:relative;overflow:hidden;background:#cadcdb}.lj-landscape svg{width:100%;height:100%;display:block}.lj-station-view{margin:0 30px;position:relative;border-radius:100px 100px 6px 6px;overflow:hidden}.lj-station-note{position:absolute;top:18px;left:0;right:0;text-align:center;font-size:13px;font-style:italic;color:#667d71}.lj-train{position:absolute;bottom:16%;left:27%;display:flex;gap:5px;filter:drop-shadow(0 5px 3px #41544125)}.lj-engine,.lj-car{width:83px;height:46px;background:#82988a;border:2px solid #526b5e;border-radius:9px 9px 3px 3px;position:relative;display:flex;gap:7px;padding:10px 8px;box-sizing:border-box}.lj-car:before,.lj-engine:before{content:'';position:absolute;bottom:-9px;left:10px;width:13px;height:13px;border-radius:50%;background:#58625a;box-shadow:44px 0 #58625a}.lj-car:after{content:'';position:absolute;top:-5px;left:-4px;right:-4px;border-radius:4px;background:#e1d9b9;height:6px}.lj-train span{display:block;width:16px;height:18px;background:#f2dfab;border-radius:4px 4px 0 0}.lj-engine{width:66px;background:#687f70;flex-direction:row-reverse;border-radius:14px 5px 4px 4px}.lj-engine:before{box-shadow:29px 0 #58625a}.lj-engine:after{content:'';width:13px;height:15px;background:#627866;position:absolute;top:-15px;left:7px;border-radius:3px 3px 0 0}.lj-steam{position:absolute;left:7px;top:-39px;width:22px;height:16px;background:#fbf8e2b0;border-radius:50%;box-shadow:20px -13px 0 4px #fbf8e260,48px -25px 0 7px #fbf8e230}.lj-station-sign{position:absolute;bottom:28%;right:7%;text-align:center;background:#ede3c8;padding:10px 18px;border:3px solid #9d9f81;border-radius:4px;font-size:15px;transform:rotate(-2deg);box-shadow:0 22px 0 -19px #616f59}.lj-station-sign small{font:9px system-ui;letter-spacing:1px}.lj-fireflies{position:absolute;bottom:8%;left:10%;color:#fff5c3;font-size:25px;word-spacing:30px}.lj-booking{padding:25px 40px 12px}.lj-booking-label{display:flex;justify-content:space-between;gap:10px;font:9px system-ui;letter-spacing:1.5px;color:#828a7c;margin-bottom:12px}.lj-destinations{display:grid;grid-template-columns:1fr 1fr;gap:15px}.lj-destination{border:1px solid #d8ddcd;background:#fffdf4;color:#475b50;padding:19px 16px;display:flex;align-items:center;gap:15px;text-align:left;border-radius:7px;transition:transform .25s,box-shadow .25s}.lj-destination:hover{transform:translateY(-3px);box-shadow:0 7px 15px #49634b0e}.lj-route-number{background:var(--city-color);border-radius:50%;width:32px;height:32px;display:grid;place-items:center;font:10px system-ui}.lj-destination strong{font:normal 21px Georgia;display:block}.lj-destination small{font:10px system-ui;color:#828777;display:block;margin-top:6px}.lj-arrow{margin-left:auto;font-size:24px;color:#95a086}.lj .lj-small{font:11px/1.6 system-ui;color:#8b8e7e;text-align:center;margin:16px 0 0}.lj-footer{border-top:1px solid #e4e5d9;margin-top:18px}.lj-ticket-stage{text-align:center;padding:55px 25px}.lj-ticket{width:min(440px,100%);box-sizing:border-box;margin:25px auto;background:#fffbea;border:1px solid #d8d8be;border-radius:12px;box-shadow:0 15px 35px #52604b15;text-align:left;padding:25px 30px;animation:lj-print .7s ease-out}.lj-ticket-brand{font:11px system-ui;letter-spacing:2px;display:flex;justify-content:space-between}.lj-ticket p{font:9px system-ui;letter-spacing:2px;color:#8b8e79}.lj-ticket-route{display:flex;justify-content:space-between;align-items:center;padding:23px 0;border-bottom:1px dashed #b8bea3}.lj-ticket-route small,.lj-ticket-route strong,.lj-ticket-route div>span{display:block}.lj-ticket-route small{font:9px system-ui;letter-spacing:2px;color:#8b907d}.lj-ticket-route strong{font:normal 24px Georgia;margin:8px 0}.lj-ticket-route div>span{font:12px system-ui;letter-spacing:2px}.lj-ticket-bottom{display:flex;justify-content:space-between;align-items:center;padding-top:23px;font:9px/1.9 system-ui;letter-spacing:1px}.lj-stamp{border:2px solid #929e88;padding:8px;color:#778a70;text-align:center;transform:rotate(-9deg);animation:lj-stamp .9s ease-out}.lj-text-button{color:#627866;background:none;border:0;border-bottom:1px solid #b7bea9;padding:8px 0;font-size:12px!important}.lj-ticket-stage>.lj-text-button{display:block;margin:14px auto}.lj-riding .lj-landscape{height:350px}.lj-riding .lj-station-sign{display:none}.lj-riding .lj-trees-back{animation:lj-scroll 16s linear infinite}.lj-riding .lj-trees-front{animation:lj-scroll 9s linear infinite}.lj-riding .lj-far{animation:lj-drift 15s linear infinite alternate}.lj-riding .lj-train{animation:lj-bob .9s ease-in-out infinite alternate}.lj-riding .lj-steam{animation:lj-puff 2s infinite}.lj-ride-bottom{display:flex;align-items:center;justify-content:space-between;gap:15px;padding:20px 30px;font-size:13px}.lj-progress{height:2px;background:#9aaa87;transform-origin:left;animation:lj-progress 5.6s linear}.lj-arrival{display:grid;grid-template-columns:1.05fr 1fr;min-height:570px;animation:lj-print .7s ease-out}.lj-arrival-scene{position:relative;overflow:hidden;background:#d2ded0;display:flex;flex-direction:column;justify-content:flex-end}.lj-arrival-scene .lj-landscape{position:absolute;inset:0;height:100%}.lj-arrival-scene .lj-train{left:8%;transform:scale(.8);transform-origin:left}.lj-arrival-scene .lj-station-sign{right:8%;bottom:30%}.lj-welcome{position:absolute;top:38px;left:28px;right:28px;text-align:center}.lj-welcome>span{font:9px system-ui;letter-spacing:3px;color:#6a8174}.lj .lj-welcome h1{font:normal 34px/1.2 Georgia;margin:14px 0;color:#43584e}.lj .lj-welcome p{font:13px/1.6 Georgia;color:#6a8174}.lj-return{z-index:1;align-self:center;margin:25px;background:#f8f5e8e6;color:#4b6554;border:1px solid #9da989;border-radius:30px;padding:12px 20px;font-size:12px!important}.lj-album{padding:28px 30px;min-width:0}.lj .lj-album h2{font:normal 32px Georgia;margin:8px 0;color:#43584e}.lj .lj-album p{font:12px/1.6 Georgia;color:#858c7b;margin:5px 0}.lj .lj-album .lj-sample-note{font:9px/1.5 system-ui;color:#8c8c7b;margin:12px 0}.lj-postcards{max-height:365px;overflow:auto;padding:8px 12px 15px;scrollbar-width:thin;scrollbar-color:#bac4ab transparent}.lj-postcard{background:#fffdf4;border:1px solid #e7e4d6;display:block;width:100%;padding:10px 10px 14px;margin:5px 0 22px;box-shadow:0 4px 8px #53604812;transform:rotate(-2deg);text-align:left;color:#526653;transition:transform .25s}.lj-postcard:nth-child(even){transform:rotate(2deg)}.lj-postcard:hover{transform:rotate(0)}.lj-postcard img{width:100%;height:155px;object-fit:cover;display:block}.lj-photo-caption{display:block;font:italic 14px/1.5 Georgia;margin:10px 3px 4px}.lj-postcard small{font:8px system-ui;letter-spacing:1.5px;color:#9a9b88;margin-left:3px}.lj-lightbox{position:absolute;inset:0;z-index:10;background:#283e36f5;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:45px 35px;color:#faf7e9;box-sizing:border-box;min-height:100%}.lj-lightbox figure{margin:0;max-width:100%;text-align:center}.lj-lightbox img{display:block;max-width:100%;max-height:430px;max-height:min(430px,55vh);object-fit:contain;margin:auto;border:9px solid #fffbed}.lj-lightbox figcaption{font:italic 18px/1.5 Georgia;margin-top:16px}.lj-lightbox figcaption small{display:block;font:10px system-ui;letter-spacing:1px;margin-top:8px;color:#bdc8b7}.lj-lightbox-close{position:absolute;right:18px;top:10px;border:0;background:none;color:#fffbed;font-size:30px!important}.lj-lightbox-nav{display:flex;align-items:center;gap:25px;margin-top:22px;font:11px Georgia;color:#c0cbb9}.lj-lightbox-nav button{border:1px solid #819184;border-radius:50%;width:38px;height:38px;background:transparent;color:#faf7e9}.lj-image-fallback:not([hidden]){display:grid;place-content:center;min-height:155px;background:linear-gradient(135deg,#c6d5bd,#e5dfc7);text-align:center;font:14px/2 Georgia;color:#526b5e}.lj [hidden]{display:none!important}@keyframes lj-scroll{to{transform:translateX(-1050px)}}@keyframes lj-drift{to{transform:translateX(-60px)}}@keyframes lj-bob{to{translate:0 -2px}}@keyframes lj-puff{to{opacity:0;translate:20px -12px}}@keyframes lj-print{from{opacity:0;transform:translateY(-15px)}to{opacity:1;transform:translateY(0)}}@keyframes lj-stamp{0%,65%{opacity:0;scale:1.4}100%{opacity:1;scale:1}}@keyframes lj-progress{from{transform:scaleX(0)}to{transform:scaleX(1)}}@media(max-width:650px){.lj-top,.lj-footer{padding:14px 18px;font-size:8px}.lj-heading{padding:25px 12px 20px}.lj-station-view{margin:0 14px;border-radius:60px 60px 5px 5px}.lj-landscape{height:245px}.lj-booking{padding:22px 20px 5px}.lj-destinations{grid-template-columns:1fr}.lj-booking-label{font-size:8px;letter-spacing:.5px}.lj-arrival{grid-template-columns:1fr}.lj-arrival-scene{min-height:350px}.lj-album{padding:25px}.lj-postcards{display:flex;gap:20px;max-height:none;overflow:auto;padding:10px}.lj-postcard{min-width:235px;width:235px;margin:0 0 10px}.lj-ride-bottom{padding:15px;font-size:11px}.lj-train{left:12%;scale:.8}.lj-station-sign{font-size:12px;right:4%;padding:8px}.lj-lightbox{position:fixed;inset:45px 8px 60px;min-height:0;padding:40px 18px}.lj-lightbox img{box-sizing:border-box}.lj-top>span:last-child{display:none}}@media(prefers-reduced-motion:reduce){.lj *{animation:none!important;transition:none!important}}
+
+
+/* Camera-follow forest: each strip is two identical tiles, translated by one tile. */
+.lj-forest-world{height:310px;background:#b2d3ca;container-type:inline-size}
+.lj-forest-sky,.lj-world-layer,.lj-forest-haze,.lj-forest-floor,.lj-light-shafts,.lj-canopy-shadow,.lj-particles,.lj-forest-vignette{position:absolute;inset:0;pointer-events:none}
+.lj-forest-sky{background:radial-gradient(ellipse at 67% 15%,#e3edd3 0,transparent 45%),linear-gradient(#9fc9c7,#c3d7b5 70%,#92b6a1)}
+.lj-world-layer{width:200%;right:auto;animation:lj-world-scroll var(--travel-time) linear infinite;animation-play-state:paused;will-change:auto}
+.lj-world-layer>svg{width:100%;height:100%;display:block;overflow:visible}
+.lj-depth-mountains{opacity:.48}.lj-depth-distant{opacity:.62}.lj-forest-haze{background:linear-gradient(90deg,#d4e3c500,#d4e3c542 55%,#d4e3c500);inset:15% 0 10%}
+.lj-forest-floor{top:79%;background:linear-gradient(#7d9b78,#385e50)}
+.lj-light-shafts{opacity:.48;background:linear-gradient(111deg,transparent 21%,#f6f5c02b 21.3%,#f6f5c006 25%,transparent 25.2%,transparent 48%,#ffffd448 48.2%,#faf4cc08 53%,transparent 53.3%,transparent 70%,#f8f8d023 70.2%,transparent 77%);transform-origin:top}
+.lj-depth-near{z-index:4}.lj-depth-grass{z-index:5}.lj-depth-track{z-index:2}
+.lj-canopy-shadow{z-index:6;background:linear-gradient(#1c51473b,transparent 25%,transparent 83%,#234a3b45)}
+.lj-forest-vignette{z-index:7;box-shadow:inset 0 0 65px #234b4233}
+.lj-forest-world .lj-train{z-index:3;left:36%;bottom:14%;gap:5px;transform-origin:center bottom;scale:.83;filter:drop-shadow(0 5px 3px #203c3a40);animation:none}
+.lj-forest-world .lj-car{width:71px;height:43px;border-color:#4c685e;background:linear-gradient(#b1ba9d 0 63%,#829784 64%);padding:8px 7px;gap:5px;border-radius:5px}
+.lj-forest-world .lj-car:after{background:#e8dfbe;height:5px;top:-4px}
+.lj-forest-world .lj-car span{width:14px;height:17px;background:linear-gradient(135deg,#f9e9b6,#d9c796);border:1px solid #7d927f;border-radius:4px 4px 1px 1px;box-shadow:0 0 7px #f3dfab33}
+.lj-forest-world .lj-engine{width:78px;height:46px;display:block;position:relative;border:0;background:none;padding:0;box-shadow:none}
+.lj-forest-world .lj-engine>span{position:absolute;left:0;top:-7px;width:30px;height:43px;border:2px solid #46675b;border-radius:3px;background:linear-gradient(#d8d6b2 0 9%,#8ca28d 10%)}
+.lj-forest-world .lj-engine>span:after{content:'';position:absolute;left:6px;top:9px;width:15px;height:17px;border-radius:5px 5px 1px 1px;background:#f3e3b0;border:1px solid #637e6b}
+.lj-forest-world .lj-engine>span:before{content:'';position:absolute;top:-6px;left:-5px;width:37px;height:6px;border-radius:4px;background:#e5dabc}
+.lj-forest-world .lj-car:before,.lj-forest-world .lj-engine:before,.lj-forest-world .lj-engine:after{content:none}
+.lj-boiler{position:absolute;left:30px;top:11px;width:47px;height:27px;border-radius:3px 12px 6px 2px;background:linear-gradient(#89a38c,#58796b);border:2px solid #46675b}
+.lj-chimney{position:absolute;right:14px;top:0;width:9px;height:15px;background:#526f61;border-top:4px solid #b4b999;border-radius:2px}
+.lj-headlamp{position:absolute;right:-2px;top:21px;width:7px;height:9px;border-radius:50%;background:#ffedb0;box-shadow:5px 0 12px #f8e1a25e}
+.lj-wheel{position:absolute!important;bottom:-7px;left:10px;display:block;width:14px;height:14px;background:repeating-conic-gradient(#d5c7a1 0deg 9deg,#617268 9deg 60deg);border:3px solid #3d574d;border-radius:50%;box-sizing:border-box;animation:lj-wheel-turn 1.5s linear infinite paused}
+.lj-wheel+.lj-wheel{left:auto;right:8px}.lj-engine .lj-wheel{width:18px;height:18px;bottom:-6px;left:7px}.lj-engine .lj-wheel+.lj-wheel{left:auto;right:9px;width:14px;height:14px}
+.lj-forest-world .lj-steam{left:auto;right:9px;top:-24px;width:15px;height:12px;box-shadow:-15px -10px 0 3px #f1f4db65,-38px -17px 0 6px #f1f4db25;animation:none}
+.lj-particles{z-index:6;overflow:hidden}.lj-particles i{position:absolute;left:var(--x);top:var(--y);animation-duration:var(--duration);animation-delay:var(--delay);animation-iteration-count:infinite;animation-play-state:paused}
+.lj-mote{width:3px;height:3px;border-radius:50%;background:#fff4be;box-shadow:0 0 7px 2px #ecf6bc80;animation-name:lj-mote-drift;opacity:.7}
+.lj-falling-leaf{width:8px;height:4px;border-radius:1px 90% 1px 90%;background:#d2dca3;animation-name:lj-leaf-drift;opacity:.75}
+.lj-forest-world .lj-station-sign{z-index:6;bottom:27%;font-size:12px;padding:7px 13px;right:9%;background:#eee8c9e8;border-color:#8d9b7c}
+.lj-riding .lj-forest-world{height:clamp(300px,43vw,430px)}
+.lj-riding .lj-world-layer{animation-play-state:running;will-change:transform}
+.lj-riding .lj-forest-world .lj-train{animation:lj-train-sway 1.7s ease-in-out infinite}
+.lj-riding .lj-forest-world .lj-car{animation:lj-carriage-rock 1.4s ease-in-out infinite alternate}.lj-riding .lj-car:nth-child(2){animation-delay:-.5s}
+.lj-riding .lj-wheel,.lj-riding .lj-particles i{animation-play-state:running}
+.lj-riding .lj-forest-world .lj-steam{animation:lj-steam-trail 2.5s ease-out infinite}
+.lj-riding .lj-light-shafts{animation:lj-sun-breathe 8s ease-in-out infinite alternate}
+.lj-riding .lj-station-sign{display:none}
+.lj-station-view{border-radius:55px 55px 5px 5px}.lj-station-note{z-index:8;color:#e7eed8;text-shadow:0 1px 6px #244f3f}
+.lj-arrival-scene .lj-forest-world{height:100%}.lj-arrival-scene .lj-train{left:12%;scale:.65;transform:none}
+.lj-welcome{z-index:8;background:#f1f2dfd9;backdrop-filter:blur(5px);padding:18px 15px;border:1px solid #f3f5e357;border-radius:5px}.lj-return{z-index:8}
+@keyframes lj-world-scroll{to{transform:translateX(-50%)}}
+@keyframes lj-wheel-turn{to{transform:rotate(360deg)}}
+@keyframes lj-train-sway{0%,100%{translate:0 0;rotate:0deg}50%{translate:0 -1px;rotate:.15deg}}
+@keyframes lj-carriage-rock{to{translate:0 -1px;rotate:-.2deg}}
+@keyframes lj-steam-trail{from{opacity:.75;transform:translate(0,0) scale(.8)}to{opacity:0;transform:translate(-32px,-14px) scale(1.5)}}
+@keyframes lj-mote-drift{0%,100%{transform:translate(0,0);opacity:.15}45%{opacity:.85}75%{transform:translate(-36px,-24px);opacity:.45}}
+@keyframes lj-leaf-drift{0%{transform:translate(35px,-45px) rotate(0);opacity:0}15%{opacity:.65}85%{opacity:.65}100%{transform:translate(-90px,120px) rotate(190deg);opacity:0}}
+@keyframes lj-sun-breathe{to{opacity:.65;transform:skewX(-2deg)}}
+@media(max-width:650px){.lj-forest-world{height:270px}.lj-forest-world .lj-train{left:22%;scale:.65}.lj-riding .lj-forest-world{height:330px}.lj-arrival-scene .lj-train{left:17%;scale:.65}.lj-arrival-scene .lj-forest-world{height:100%}}
+@media(prefers-reduced-motion:reduce){.lj .lj-world-layer,.lj .lj-wheel,.lj .lj-particles i,.lj .lj-steam,.lj .lj-train,.lj .lj-car,.lj .lj-light-shafts{animation:none!important;will-change:auto}}
+
+/* Painted woodland: textured art carries the scene; light and plants add depth. */
+.lj-painted-world{height:380px;background:#285f51}
+.lj-painted-forest{position:absolute;inset:0 auto 0 0;width:400%;display:flex;animation:lj-painted-travel 110s linear infinite paused}
+.lj-painted-panel{flex:0 0 25%;height:100%;background:url('assets/little-journeys-painted-forest.webp') center/cover no-repeat}
+.lj-painted-panel:nth-child(even){transform:scaleX(-1)}
+.lj-riding .lj-painted-forest{animation-play-state:running;will-change:transform}
+.lj-painted-world .lj-depth-distant{z-index:1;opacity:1;mix-blend-mode:screen}
+.lj-painted-world .lj-depth-grass{opacity:.8}
+.lj-painted-world .lj-depth-track{opacity:.83}
+.lj-mist{position:absolute;inset:0;pointer-events:none;z-index:1;animation:lj-mist-breathe 15s ease-in-out infinite alternate}
+.lj-mist-distant{background:radial-gradient(ellipse at 70% 51%,#d4f2d127,transparent 48%),radial-gradient(ellipse at 30% 61%,#b5e9d219,transparent 44%);mix-blend-mode:screen}
+.lj-mist-low{top:66%;z-index:4;background:radial-gradient(ellipse at 68% 50%,#c4e5ba24,transparent 65%);animation-delay:-7s}
+.lj-painted-world .lj-light-shafts{z-index:1;opacity:.6;mix-blend-mode:screen;background:linear-gradient(116deg,transparent 38%,#fff5b812 38.2%,#f7f6bd09 41%,transparent 41.2%,transparent 62%,#e9f7cd33 62.2%,#eaf4c70b 66%,transparent 66.5%,transparent 78%,#f5f6ce17 78.2%,transparent 83%)}
+.lj-painted-world .lj-canopy-shadow{background:linear-gradient(#0c38384a,transparent 23%,transparent 73%,#082f3482)}
+.lj-painted-world .lj-forest-vignette{box-shadow:inset 0 0 90px #0938325c}
+.lj-painted-world .lj-train{scale:.7;left:39%;filter:drop-shadow(0 4px 2px #092c2b55) drop-shadow(0 0 10px #e3ebb21c)}
+.lj-painted-world .lj-car{background:linear-gradient(#a4b39a 0 63%,#678b78 64%);border-color:#3f675a}
+.lj-painted-world .lj-car span{background:linear-gradient(135deg,#fff0bd,#e4cd91);box-shadow:0 0 9px #ffebb966}
+.lj-painted-world .lj-headlamp{box-shadow:4px 0 8px #ffe8a9aa,12px 0 28px 9px #e3ed9c33}
+.lj-painted-world .lj-station-sign{right:6%;font-size:11px;border-width:2px;opacity:.88;box-shadow:0 3px 15px #0c2d3233;transform:rotate(-2deg)}
+.lj-painted-world .lj-mote{width:var(--mote-size);height:var(--mote-size);background:#fff7c8;box-shadow:0 0 5px 1px #e7f7a877,0 0 13px 2px #daf2b133;animation-play-state:running}
+.lj-painted-world .lj-falling-leaf{background:#d8e6a5;animation-play-state:running;opacity:.5}
+.lj-riding .lj-painted-world{height:clamp(350px,47vw,480px)}
+.lj-station-view{border-radius:12px;box-shadow:0 9px 30px #294c3a1a;border:4px solid #edeedd}
+.lj-station-note{top:21px;font-size:12px;letter-spacing:.6px;text-shadow:0 1px 12px #092f2c,0 1px 3px #092f2c}
+.lj-arrival-scene .lj-painted-world{height:100%}.lj-arrival-scene .lj-train{left:19%;scale:.62}
+@keyframes lj-painted-travel{to{transform:translateX(-50%)}}
+@keyframes lj-mist-breathe{from{opacity:.45;translate:-1% 0}to{opacity:1;translate:1% -1%}}
+@media(max-width:650px){.lj-painted-world{height:320px}.lj-riding .lj-painted-world{height:370px}.lj-painted-world .lj-train{left:26%;scale:.6}.lj-painted-world .lj-station-sign{font-size:10px;right:5%;padding:5px 9px}.lj-arrival-scene .lj-painted-world{height:100%}.lj-arrival-scene .lj-train{left:22%;scale:.6}}
+@media(prefers-reduced-motion:reduce){.lj .lj-painted-forest,.lj .lj-mist,.lj .lj-painted-world .lj-particles i{animation:none!important;will-change:auto}}
+
+/* Begin the journey only when the ticket holder chooses Travel. */
+.lj-travel-button{display:block;margin:20px auto 14px;padding:13px 34px;border:1px solid #526b5e;border-radius:999px;background:#526b5e;color:#fffdf4;box-shadow:0 4px 12px #294c3a20;transition:background .2s}
+.lj-travel-button:hover{background:#40584b}
+
+/* Spacious travel window and an album without nested scrolling. */
+dialog.travel-window{width:calc(100vw - 32px);max-width:1600px;height:calc(100svh - 40px);max-height:calc(100svh - 40px);box-sizing:border-box}
+.travel-window .window-bar{box-sizing:border-box;height:46px}
+.travel-window .window-content{height:calc(100% - 46px);max-height:none;box-sizing:border-box;overflow:auto;padding:0}
+.travel-window .lj{min-height:100%}
+.travel-window .lj-arrival{grid-template-columns:1fr;min-height:0}
+.travel-window .lj-arrival-scene{height:280px;min-height:0}
+.travel-window .lj-arrival-scene .lj-welcome{top:24px;left:24px;right:auto;width:min(370px,42%);box-sizing:border-box}
+.travel-window .lj-arrival-scene .lj-return{align-self:flex-start;margin:20px 24px}
+.travel-window .lj-arrival-scene .lj-train{left:65%;scale:.9}
+.travel-window .lj-arrival-scene .lj-station-sign{right:12%;bottom:38%}
+.travel-window .lj-postcards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px;max-height:none;overflow:visible;padding:12px}
+.travel-window .lj-postcard{width:100%;min-width:0;margin:0;box-sizing:border-box}
+.travel-window .lj-postcard img{height:clamp(160px,16vw,230px)}
+.travel-window .lj-lightbox{position:fixed;inset:0;min-height:0}
+.travel-window .lj-lightbox img{max-height:calc(100svh - 230px);box-sizing:border-box}
+@media(min-width:1001px){
+ .travel-window .lj-heading{padding:20px 20px 16px}
+ .travel-window .lj-station-view .lj-painted-world{height:clamp(220px,36svh,380px)}
+ .travel-window .lj-booking{padding-top:18px}
+}
+@media(max-width:1100px){.travel-window .lj-postcards{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:650px){
+ dialog.travel-window{width:calc(100vw - 12px);height:calc(100svh - 16px);max-height:calc(100svh - 16px)}
+ .travel-window .lj-arrival{grid-template-columns:1fr}
+ .travel-window .lj-arrival-scene{height:320px;min-height:0}
+ .travel-window .lj-arrival-scene .lj-welcome{top:16px;left:16px;right:16px;width:auto;padding:12px}
+ .travel-window .lj-arrival-scene .lj-welcome h1{font-size:26px;margin:6px 0}
+ .travel-window .lj-arrival-scene .lj-train{left:45%;bottom:28%;scale:.75}
+ .travel-window .lj-arrival-scene .lj-return{margin:14px 16px}
+ .travel-window .lj-arrival-scene .lj-station-sign{display:none}
+ .travel-window .lj-postcards{grid-template-columns:1fr;gap:20px}
+ .travel-window .lj-postcard img{height:auto;aspect-ratio:4/3}
+}
+
+/* Keep train carriages at their drawn proportions in every scene. */
+.lj-painted-world .lj-train{width:max-content}
+.lj-painted-world .lj-car,.lj-painted-world .lj-engine{flex-shrink:0}
+.travel-window .lj-riding{max-width:1100px;margin:0 auto;overflow:hidden;border-radius:12px}
+.travel-window .lj-riding .lj-painted-world{height:auto;aspect-ratio:16/7;min-height:280px;max-height:440px}
+
+/* A walking path welcomes every kind of journey. */
+.lj-woodland{position:relative;height:auto;aspect-ratio:3.6;overflow:hidden;background:#668069}
+.lj-woodland-art,.lj-woodland-shade,.lj-fireflies{position:absolute;inset:0;pointer-events:none}
+.lj-woodland-art{background:url('assets/little-journeys-woodland-reference.png') center/cover no-repeat;transition:filter .6s}
+.lj-woodland-shade{background:linear-gradient(180deg,#142f291a,transparent 50%,#142f2926);transition:background .6s}
+.lj-path-sign{position:absolute;right:5%;bottom:20%;background:#f8f3dfeb;border:3px double #b9b99c;border-radius:5px;padding:12px 24px;color:#43584e;box-shadow:0 3px 14px #18352d26;font:22px Georgia;text-align:center;rotate:-2deg}
+.lj-path-sign small{display:block;margin-top:9px;font:10px system-ui;letter-spacing:2px}
+.lj-station-note{font-size:16px;top:28px}
+.lj-fireflies{display:none;overflow:hidden}
+.lj-fireflies i{position:absolute;left:var(--x);top:var(--y);width:4px;height:4px;border-radius:50%;background:#f4ffb4;box-shadow:0 0 7px 2px #efff9acc,0 0 20px 5px #d9fa6b55;animation:lj-firefly-wander var(--duration) ease-in-out var(--delay) infinite alternate}
+.travel-window .lj-arrival-scene .lj-woodland{position:absolute;inset:0;width:100%;height:100%;aspect-ratio:auto}
+@keyframes lj-firefly-wander{0%{opacity:.15;transform:translate(-12px,8px)}40%{opacity:1}70%{opacity:.4}100%{opacity:.85;transform:translate(22px,-20px)}}
+:root[data-theme="dark"] .travel-window .window-content{background:#172b29}
+:root[data-theme="dark"] .lj{color:#d4dfcc}
+:root[data-theme="dark"] .lj .lj-heading h1,:root[data-theme="dark"] .lj .lj-album h2{color:#e1e6d4}
+:root[data-theme="dark"] .lj .lj-heading p,:root[data-theme="dark"] .lj .lj-album p,:root[data-theme="dark"] .lj .lj-small,:root[data-theme="dark"] .lj-kicker,:root[data-theme="dark"] .lj-booking-label,:root[data-theme="dark"] .lj-top,:root[data-theme="dark"] .lj-footer{color:#a8bcab}
+:root[data-theme="dark"] .lj-top,:root[data-theme="dark"] .lj-footer{border-color:#39504a}
+:root[data-theme="dark"] .lj-station-view{border-color:#344c43;box-shadow:0 9px 30px #08191640}
+:root[data-theme="dark"] .lj-woodland-art{background-image:url('assets/little-journeys-woodland-night.png');filter:none}
+:root[data-theme="dark"] .lj-woodland-shade{background:radial-gradient(ellipse at 66% 55%,#ffd27a0a,transparent 28%)}
+:root[data-theme="dark"] .lj-fireflies{display:block}
+:root[data-theme="dark"] .lj-path-sign{background:#d7d8bde8;border-color:#929e7c;box-shadow:0 0 24px #e4f2a21a}
+:root[data-theme="dark"] .lj-destination{background:#233c35;border-color:#48604e;color:#e2e5ce}
+:root[data-theme="dark"] .lj-destination small{color:#b1c0a7}
+:root[data-theme="dark"] .lj-route-number{color:#34483d}
+:root[data-theme="dark"] .lj-ticket,:root[data-theme="dark"] .lj-postcard{background:#293e35;border-color:#4c6050;color:#e1e3cc}
+:root[data-theme="dark"] .lj-ticket p,:root[data-theme="dark"] .lj-ticket-route small,:root[data-theme="dark"] .lj-ticket-bottom,:root[data-theme="dark"] .lj-postcard small,:root[data-theme="dark"] .lj-text-button{color:#b5c4ab}
+:root[data-theme="dark"] .lj-welcome{background:#1a332ee8;border-color:#58705b}
+:root[data-theme="dark"] .lj .lj-welcome h1{color:#e2e6cf}
+:root[data-theme="dark"] .lj .lj-welcome p,:root[data-theme="dark"] .lj-welcome>span{color:#b6c9b5}
+:root[data-theme="dark"] .lj-painted-panel{background-image:url('assets/little-journeys-night-travel.png');filter:none}
+:root[data-theme="dark"] .lj-light-shafts{opacity:.12}
+@media(max-width:650px){.lj-woodland{height:290px}.lj-path-sign{font-size:17px;padding:10px 14px;right:5%;bottom:12%}.lj-station-note{font-size:13px}}
+@media(prefers-reduced-motion:reduce){.lj-fireflies i{animation:none;opacity:.7}.lj-woodland-art{transition:none}}
+
+/* The reference artwork already contains its own Little Journeys sign. */
+.lj-woodland .lj-path-sign{display:none}
+
+/* Moonlit mist complements the illustrated night lighting. */
+:root[data-theme="dark"] .lj-woodland{background:#101d39}
+:root[data-theme="dark"] .lj-woodland-shade::after{content:'';position:absolute;inset:40% -4% 0;background:radial-gradient(ellipse at 42% 60%,#c0bdff16,transparent 55%);animation:lj-night-mist 18s ease-in-out infinite alternate}
+:root[data-theme="dark"] .lj-fireflies i:nth-child(3n){width:3px;height:3px;background:#bffff0;box-shadow:0 0 6px 2px #a9ffe5aa,0 0 18px 4px #9debd633}
+:root[data-theme="dark"] .lj-fireflies i:nth-child(4n){width:2px;height:2px}
+:root[data-theme="dark"] .lj-station-note{color:#e1e6ff;text-shadow:0 2px 10px #12162c}
+@keyframes lj-night-mist{from{transform:translateX(-2%);opacity:.45}to{transform:translateX(2%);opacity:1}}
+@media(prefers-reduced-motion:reduce){:root[data-theme="dark"] .lj-woodland-shade::after{animation:none}}
+
+/* A local invitation for New York, with no train ticket or ride. */
+.lj-local-stage{padding:clamp(24px,5vw,64px) 24px;text-align:center}
+.lj-local-card{max-width:1060px;margin:0 auto 20px;padding:26px 28px 0;border:1px solid #d7d9c6;border-radius:28px;background:#faf8ef;color:#536053;font-family:system-ui,sans-serif;text-align:left}
+.lj-local-brand{display:flex;justify-content:space-between;align-items:center;font-size:14px;font-weight:600;color:#758174}
+.lj-local-brand>span:last-child{font-size:27px;color:#909d84}
+.lj-local-copy{text-align:center;padding:42px 16px 48px}
+.lj-home-icon{display:block;width:36px;height:36px;margin:0 auto 18px;color:#86947d}
+.lj .lj-local-copy h1{font:600 clamp(23px,3vw,30px)/1.3 system-ui,sans-serif;margin:0 0 20px;color:inherit}
+.lj .lj-local-copy p{font:normal clamp(15px,2vw,21px)/1.6 system-ui,sans-serif;margin:0;color:#8c9585}
+.lj-local-explore{display:block;width:100%;border:0;border-top:1px solid #d7d9c6;padding:24px 12px;background:transparent;color:#63725f;font-size:20px!important;font-weight:600!important}
+.lj-local-explore:hover{color:#3b543d;background:#a3b39512}
+:root[data-theme="dark"] .lj-local-card{background:#24392f;border-color:#4c6050;color:#e1e6d4}
+:root[data-theme="dark"] .lj-local-brand,:root[data-theme="dark"] .lj-home-icon,:root[data-theme="dark"] .lj .lj-local-copy p{color:#b0c1a7}
+:root[data-theme="dark"] .lj-local-explore{border-color:#4c6050;color:#d2ddc5}
+@media(max-width:650px){.lj-local-stage{padding:24px 14px}.lj-local-card{padding:18px 18px 0;border-radius:20px}.lj-local-copy{padding:32px 0}.lj-local-explore{font-size:17px!important;padding:20px 8px}}
+
+/* Albums waiting for personal photographs. */
+.lj-construction{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:12px;min-height:220px;margin:24px 0 8px;padding:32px 20px;box-sizing:border-box;border:1px dashed #b8c3ad;border-radius:16px;background:#f1f1e780;text-align:center}
+.lj-construction svg{width:42px;height:42px;color:#879879}
+.lj .lj-construction h3{font:normal clamp(23px,3vw,30px)/1.3 Georgia,serif;color:#536b56;margin:0}
+.lj .lj-construction p{margin:0;font:13px/1.7 system-ui,sans-serif;color:#778470}
+:root[data-theme="dark"] .lj-construction{background:#20382f;border-color:#59705a}
+:root[data-theme="dark"] .lj .lj-construction h3{color:#dce5cd}
+:root[data-theme="dark"] .lj .lj-construction p,:root[data-theme="dark"] .lj-construction svg{color:#b0c3a4}

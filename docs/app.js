@@ -28,10 +28,10 @@ const explorerTree = {
     ]},
     {id:'travel',name:'Travel With Me',kind:'folder',keywords:'travel destinations cities photos albums',children:[
       {id:'travel-cities',name:'Cities & Photo Albums',kind:'folder',keywords:'destinations travel photos',children:[
-        {id:'travel-cities-coming',name:'Under construction',kind:'file',app:'travel',keywords:'cities destinations'}
+        {id:'travel-cities-coming',name:'Little Journeys',kind:'file',app:'travel',keywords:'cities destinations'}
       ]},
       {id:'travel-favorites',name:'Favorites',kind:'folder',keywords:'saved favorite places',children:[
-        {id:'travel-favorites-coming',name:'Under construction',kind:'file',app:'travel',keywords:'destinations places'}
+        {id:'travel-favorites-coming',name:'Little Journeys',kind:'file',app:'travel',keywords:'destinations places'}
       ]}
     ]},
     {id:'resume',name:'Resume.pdf',kind:'file',app:'resume',keywords:'CV curriculum vitae'},
@@ -51,7 +51,7 @@ let explorerForward = [];
 let explorerSelected = null;
 let explorerSearch = '';
 const pages = {
-  travel: `<div class="travel-page"><span class="eyebrow">POSTCARDS & LITTLE DETOURS</span><h1>travel with me ♡</h1><p>Under construction.</p><div class="travel-postcard"><span aria-hidden="true">✧</span><h2>The first postcard is on its way</h2><p>Photos and stories from my adventures will live here.</p><span class="postcard-stamp" aria-hidden="true">♡</span></div></div>`,
+  travel: journeysPage,
   about: aboutPage,
   projects: projectsPage,
   resume: `<section class="resume-reader" aria-label="Cristy Zhang’s resume"><div class="resume-toolbar"><span class="resume-document-label">Cristy Zhang <span>· PDF</span></span><div class="resume-actions"><a href="assets/Cristy-Zhang-Resume-First-Page.pdf" target="_blank" rel="noopener noreferrer">Open PDF <span aria-hidden="true">↗</span><span class="sr-only"> (opens in a new tab)</span></a><a class="resume-download" href="assets/Cristy-Zhang-Resume-First-Page.pdf" download="Cristy-Zhang-Resume.pdf">Download <span aria-hidden="true">↓</span></a></div></div><div class="resume-page-view"><img class="resume-page-image" src="assets/resume-first-page.png" alt="First page of Cristy Zhang's resume" width="1530" height="1980"></div><p class="resume-fallback">Page 1 of 1 · <a href="assets/Cristy-Zhang-Resume-First-Page.pdf" target="_blank" rel="noopener noreferrer">Open the resume directly<span class="sr-only"> (opens in a new tab)</span></a>.</p></section>`,
@@ -79,6 +79,7 @@ function openApp(app, options = {}) {
   toggleMenu(false);
   search.value = '';
   filterApps('');
+  dialog.classList.toggle('travel-window', app === 'travel');
   dialog.classList.toggle('about-window', app === 'about');
   dialog.classList.toggle('projects-window', app === 'projects');
   dialog.classList.toggle('resume-window', app === 'resume');
@@ -88,6 +89,7 @@ function openApp(app, options = {}) {
   document.querySelector('#window-icon use').setAttribute('href', '#i-' + app);
   document.querySelector('#explorer-button').setAttribute('aria-pressed', String(app === 'explorer'));
   if (!preserve) content.innerHTML = pages[app];
+  if (app === 'travel' && !preserve) setupJourneys();
   if (app === 'projects' && !preserve) setupProjects(options.projectId);
   if (app === 'explorer' && !preserve) setupExplorer();
   active.textContent = apps[app]; active.hidden = false;
