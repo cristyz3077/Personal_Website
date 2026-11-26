@@ -1,6 +1,12 @@
 // Add cities here. Replace sample photo URLs with assets/photos/your-photo.jpg.
 const journeyDestinations = [
-  {id:'nyc', name:'New York City', code:'NYP', color:'#beb5ce', photos:[]},
+  {id:'nyc', name:'New York City', code:'NYP', color:'#beb5ce', photos:[
+    {src:'assets/photos/nyc-brooklyn-bridge.jpg', caption:'Brooklyn Bridge', alt:'Brooklyn Bridge spanning the East River in front of the Lower Manhattan skyline', sample:false},
+    {src:'assets/photos/nyc-hudson-yard-mall-christmas.jpg', caption:'Hudson Yard Mall (Christmas Edition)', alt:'Golden Christmas lights and garlands lining the balconies and escalators at Hudson Yards', sample:false},
+    {src:'assets/photos/nyc-night-view.jpg', caption:'New York Night View', alt:'Lower Manhattan skyline illuminated across the East River at night', sample:false},
+    {src:'assets/photos/nyc-random-snow-street-view.jpg', caption:'Random Snow Street View', alt:'Snow falling over a city intersection with illuminated storefronts and wet crosswalks', sample:false},
+    {src:'assets/photos/nyc-washington-square-park.jpg', caption:'Washington Square Park', alt:'The illuminated Washington Square Arch with a trail of streetlights behind it', sample:false},
+    {src:'assets/photos/nyc-world-trade-center.jpg', caption:'World Trade Center', alt:'People crossing the concourse beneath the white ribs of the World Trade Center Oculus', sample:false}]},
   {id:'boston', name:'Boston', subtitle:'Brick lanes & harbor days', code:'BOS', color:'#b6c8ac', photos:[
     {src:'assets/photos/boston-newbury-street.jpg', caption:'Newbury Street', alt:'Newbury Street in Boston with autumn leaves and brick storefronts', sample:false},
     {src:'assets/photos/boston-quincy-market.jpg', caption:'Quincy Market', alt:'Quincy Market in Boston with hanging lights beneath its domed ceiling', sample:false},
