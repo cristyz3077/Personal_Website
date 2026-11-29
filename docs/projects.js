@@ -1,5 +1,24 @@
 // Replace the illustrative covers with project photographs when they are ready.
 const projectArtwork = {
+  simulator: `<svg viewBox="0 0 360 240" role="img" aria-label="Five-stage CPU pipeline: IF, ID, EX, MEM, WB">
+    <rect width="360" height="240" fill="#e2dcee"/>
+    <rect x="20" y="57" width="320" height="126" rx="21" fill="#fff8f0" stroke="#b9aacb" stroke-width="2"/>
+    <path d="M26 32h64l13 13h36m67 151h51l15 15h60" fill="none" stroke="#b9aacb" stroke-width="2" stroke-linecap="round"/>
+    <g fill="#b9aacb"><circle cx="26" cy="32" r="4"/><circle cx="332" cy="211" r="4"/></g>
+    <text x="180" y="88" text-anchor="middle" fill="#62536f" font-family="monospace" font-size="15" font-weight="700">RV32I PIPELINE</text>
+    <path d="M78 127h16m-5-4 5 4-5 4m51-4h16m-5-4 5 4-5 4m51-4h16m-5-4 5 4-5 4m51-4h16m-5-4 5 4-5 4" fill="none" stroke="#80708f" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+    <g stroke="#aa9bb9" stroke-width="1.5">
+      <rect x="34" y="106" width="44" height="42" rx="10" fill="#dfd4f0"/>
+      <rect x="96" y="106" width="44" height="42" rx="10" fill="#f3d5e3"/>
+      <rect x="158" y="106" width="44" height="42" rx="10" fill="#f5dfb8"/>
+      <rect x="220" y="106" width="44" height="42" rx="10" fill="#d5e7d9"/>
+      <rect x="282" y="106" width="44" height="42" rx="10" fill="#d5e2f5"/>
+    </g>
+    <g fill="#4e405b" text-anchor="middle" font-family="monospace" font-size="15" font-weight="700">
+      <text x="56" y="133">IF</text><text x="118" y="133">ID</text><text x="180" y="133">EX</text><text x="242" y="133">MEM</text><text x="304" y="133">WB</text>
+    </g>
+    <path d="M242 148v17h-62v-14m-4 4 4-4 4 4" fill="none" stroke="#80708f" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  </svg>`,
   cpu: `<svg viewBox="0 0 360 240" aria-hidden="true"><rect width="360" height="240" fill="#d9d6e1"/><path d="m0 55 90 52 160-90 110 60M0 170l85-51 180 102 95-54" fill="none" stroke="#c4bdd3" stroke-width="18"/><g transform="translate(180 120) rotate(-23)"><rect x="-100" y="-78" width="200" height="156" rx="13" fill="#b1b5b0" stroke="#858994" stroke-width="3"/><g stroke="#e7dfb6" stroke-width="3" fill="none"><path d="M-76-55h35v24M-76-35h22v20M76-55H42v24M76-35H57v20M-76 55h35V31M76 55H42V31M-76 13h23M76 13H53"/><path d="M-30-70v22M-10-70v22M10-70v22M30-70v22M-30 70V48M-10 70V48M10 70V48M30 70V48"/></g><rect x="-49" y="-42" width="98" height="84" rx="7" fill="#595765" stroke="#d4c4a2" stroke-width="5"/><text x="0" y="-4" text-anchor="middle" fill="#ddd3e9" font-family="monospace" font-size="17">RV32I</text><text x="0" y="17" text-anchor="middle" fill="#bdb0ce" font-family="monospace" font-size="11">32-BIT</text><g fill="#e5d8a9"><circle cx="-83" cy="-61" r="4"/><circle cx="83" cy="61" r="4"/><circle cx="83" cy="-61" r="4"/><circle cx="-83" cy="61" r="4"/></g></g></svg>`,
   bot: `<svg viewBox="0 0 360 240" aria-hidden="true"><rect width="360" height="240" fill="#e4ddd0"/><g stroke="#cec3b4" fill="none"><path d="M0 190 360 70M0 100l360 120M40 240 330 0"/></g><ellipse cx="183" cy="190" rx="107" ry="20" fill="#b9ac9d" opacity=".4"/><g transform="translate(180 116) rotate(-13)"><rect x="-106" y="-20" width="25" height="83" rx="10" fill="#68646e"/><rect x="81" y="-20" width="25" height="83" rx="10" fill="#68646e"/><rect x="-85" y="-66" width="170" height="142" rx="15" fill="#b4aa89" stroke="#8c8375" stroke-width="3"/><rect x="-69" y="-54" width="138" height="111" rx="7" fill="#8e9a91" stroke="#737f78" stroke-width="3"/><g stroke="#e5d6ab" stroke-width="3" fill="none"><path d="M-55-37h30v25M55-37H25v25M-55 37h30V12M55 37H25V12M-4-38v20M-4 38V18"/></g><rect x="-21" y="-19" width="42" height="38" rx="3" fill="#535965"/><g fill="#dbc7a1"><circle cx="-55" cy="-40" r="4"/><circle cx="55" cy="-40" r="4"/><circle cx="-55" cy="42" r="4"/><circle cx="55" cy="42" r="4"/></g><rect x="-39" y="61" width="78" height="28" rx="5" fill="#d9d2bc"/><circle cx="-19" cy="75" r="9" fill="#646472"/><circle cx="19" cy="75" r="9" fill="#646472"/></g></svg>`,
   vest: `<svg viewBox="0 0 360 240" aria-hidden="true"><rect width="360" height="240" fill="#ded5e0"/><g stroke="#c3b4cd" fill="none" stroke-width="2"><path d="M27 106q12-40 24 0t24 0M285 106q12-40 24 0t24 0M18 137q13-28 26 0t26 0M290 137q13-28 26 0t26 0"/></g><g transform="translate(180 118)"><path d="m-45-88-38 19 5 60-15 83q40 22 86 9V-60q-27 6-38-28Z" fill="#9b91b0" stroke="#746d87" stroke-width="3"/><path d="m45-88 38 19-5 60 15 83q-40 22-86 9V-60q27 6 38-28Z" fill="#aaa0bc" stroke="#746d87" stroke-width="3"/><path d="M0-57V91" stroke="#e2d4df" stroke-width="4"/><g fill="#cfc0da" stroke="#827691" stroke-width="2"><circle cx="-40" cy="-19" r="16"/><circle cx="40" cy="-19" r="16"/><circle cx="-43" cy="37" r="16"/><circle cx="43" cy="37" r="16"/></g><g fill="none" stroke="#95849f" stroke-width="2"><circle cx="-40" cy="-19" r="8"/><circle cx="40" cy="-19" r="8"/><circle cx="-43" cy="37" r="8"/><circle cx="43" cy="37" r="8"/></g></g></svg>`
@@ -10,6 +29,20 @@ const projectItems = [
     `I'm currently working toward implementing a five-stage pipeline (Fetch, Decode, Execute, Memory, and Writeback), along with hazard detection and data forwarding to improve instruction execution.`,
     `My next step is to use OpenROAD to explore the physical design process and turn my processor design into a chip layout.`
   ]},
+  {
+    id: 'simulator',
+    title: 'Cycle-Accurate RISC-V Processor Simulator in Python',
+    category: 'CPU Design',
+    filters: ['CPU Design'],
+    subtitle: 'Computing Systems Architecture | Graduate Coursework, NYU Tandon',
+    description: 'A cycle-accurate RV32I processor simulator featuring single-cycle and five-stage pipelined architectures, data forwarding, hazard detection, and performance analysis.',
+    dates: 'November – December 2026',
+    status: 'Completed',
+    details: [
+      'For my Computing Systems Architecture course, I built single-cycle and five-stage pipelined RV32I simulators in Python. I implemented instruction decoding, ALU operations, the datapath, control logic, and memory, then added data forwarding, load-use hazard detection, pipeline stalling, and branch flushing.',
+      'I used test programs to verify architectural correctness and cycle-by-cycle execution, then compared the two designs using CPI, IPC, clock period, and execution time.'
+    ]
+  },
   {id:'hackathon', title:'AI-Powered Verilog Optimization Agent', category:'Hackathon', filters:['Hackathon'], link:'https://lnkd.in/gHjB3MuT', linkLabel:'View hackathon project', subtitle:'Amazon Annapurna Labs · Hack the Chip · NYU Tandon', description:'An AI agent that generates, verifies, and optimizes Verilog designs with automated testbenches and Yosys.', details:[
     `A hackathon project where my team developed an AI-powered agent that generates, verifies, and optimizes Verilog designs. Users can either describe a digital circuit to generate Verilog code or submit their own code for verification.`,
     `The system uses automated testbenches to identify errors and provide feedback for improvements. Once a design passes verification, the agent attempts to reduce its logic gate count using Yosys while ensuring the optimized design maintains the same functionality.`,
